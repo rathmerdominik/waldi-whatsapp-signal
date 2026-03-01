@@ -1,0 +1,19 @@
+{
+  "name": "waldi-bot",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@types/qrcode": "^1.5.6",
+    "baileys": "^7.0.0-rc.9",
+    "js-toml": "^1.0.2",
+    "qrcode": "^1.5.4",
+    "signal-sdk": "^0.1.4"
+  }
+}
